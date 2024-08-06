@@ -10,9 +10,17 @@
 * 객체 표현: 객체는 소문자로 시작하여 특정 클래스의 인스턴스를 의미
 * 메소드 (함수): 클래스 내에 정의된 함수
 * 실행문 변수선언 변수값 저장, 메소드 호출에 해당하는 코드로 실행문 끝에는 세미콜론(;)을 사용
-
 * [첫번째 예제]( https://github.com/Lee-HS357/24_HRD_JAVA/blob/main/Hello.java)
-
+3.자바 자료형 
+* 정수형
+> int 메모리크기 4byte
+* 실수형
+> float(값 뒤에 f) 메모리크기 4byte
+> double(기본형) 메모리크기 8byte
+* 문자형
+> char
+* 문자열 
+> String
 ## 기타 
 * 프로그램어스 https://programmers.co.kr/
 * 코드업 https://codeup.kr/
