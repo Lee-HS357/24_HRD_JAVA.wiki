@@ -26,6 +26,10 @@
 * 작은 허용 범위 타입 = 큰 허용 범위 타입
 * [세번째 예제](https://github.com/Lee-HS357/24_HRD_JAVA/blob/main/VarTest2.java)
 * Integer.parseInt : 문자열을 정수로 변환하는 자바 메서드
+4. 자바 입출력 
+* 참조형 변수: 클래스나 인터페이스를 기반으로 한 변수
+* 형식: 클래스이름 변수명 = new 클래스이름()
+> 예) Scanner scan = new Scanner(System.in)
 ## 기타 
 * 프로그램어스 https://programmers.co.kr/
 * 코드업 https://codeup.kr/
