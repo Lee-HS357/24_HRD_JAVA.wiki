@@ -11,7 +11,7 @@
 * 메소드 (함수): 클래스 내에 정의된 함수
 * 실행문 변수선언 변수값 저장, 메소드 호출에 해당하는 코드로 실행문 끝에는 세미콜론(;)을 사용
 * [첫번째 예제]( https://github.com/Lee-HS357/24_HRD_JAVA/blob/main/Hello.java)
-3. 자바 자료형 
+3. 자바 변수 자료형 
 * 정수형 데이터 타입
 > int : 4바이트 크기
 * 실수형 데이터 타입
@@ -25,6 +25,7 @@
 * 캐스팅 연산자 : 큰 타입을 작은 타입으로 변환할 때 사용
 * 작은 허용 범위 타입 = 큰 허용 범위 타입
 * [세번째 예제](https://github.com/Lee-HS357/24_HRD_JAVA/blob/main/VarTest2.java)
+* Integer.parseInt : 문자열을 정수로 변환하는 자바 메서드
 ## 기타 
 * 프로그램어스 https://programmers.co.kr/
 * 코드업 https://codeup.kr/
