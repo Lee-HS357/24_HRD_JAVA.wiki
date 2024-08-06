@@ -12,15 +12,15 @@
 * 실행문 변수선언 변수값 저장, 메소드 호출에 해당하는 코드로 실행문 끝에는 세미콜론(;)을 사용
 * [첫번째 예제]( https://github.com/Lee-HS357/24_HRD_JAVA/blob/main/Hello.java)
 3.자바 자료형 
-* 정수형
-> int 메모리크기 4byte
-* 실수형
-> float(값 뒤에 f) 메모리크기 4byte
-> double(기본형) 메모리크기 8byte
-* 문자형
-> char
-* 문자열 
-> String
+*정수형 데이터 타입
+> int: 4바이트 크기
+* 실수형 데이터 타입
+> float: 값 뒤에 f를 붙여서 표현하며, 4바이트 크기
+> double: 기본형으로 사용되며, 8바이트 크기
+* 문자형 데이터 타입
+> char:  2바이트 크기
+* 문자열 데이터 타입
+> String: 자바에서는 문자열을 다룰 때 String 클래스를 주로 사용 객체로 취급
 ## 기타 
 * 프로그램어스 https://programmers.co.kr/
 * 코드업 https://codeup.kr/
