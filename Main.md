@@ -52,7 +52,7 @@
 5. 메모리 관리
 > * 스택: 지역 변수 저장 (예: 메서드 내의 변수, for문 안의 변수)
 > * 힙: 객체와 배열을 위한 메모리 공간 할당 (예: new 연산자로 생성된 객체의 주소)
-[예제](https://github.com/Lee-HS357/24_HRD_JAVA/tree/main/day02)
+* [예제](https://github.com/Lee-HS357/24_HRD_JAVA/tree/main/day02)
 ## 기타 
 * 프로그램어스 https://programmers.co.kr/
 * 코드업 https://codeup.kr/
