@@ -30,6 +30,7 @@
 * 참조형 변수: 클래스나 인터페이스를 기반으로 한 변수
 * 형식: 클래스이름 변수명 = new 클래스이름()
 > 예) Scanner scan = new Scanner(System.in)
+# [네번째 예제](https://github.com/Lee-HS357/24_HRD_JAVA/blob/main/VarTest4.java)
 ## 자바02
 1. 연산자 
 > * 산술 연산자 *(곱셈) /(나눗셈) %(나머지) +(덧셈) -(뺄셈)
