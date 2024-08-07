@@ -10,7 +10,6 @@
 * 객체 표현 : 객체는 소문자로 시작하여 특정 클래스의 인스턴스를 의미
 * 메소드 (함수) : 클래스 내에 정의된 함수
 * 실행문 변수선언 변수값 저장, 메소드 호출에 해당하는 코드로 실행문 끝에는 세미콜론(;)을 사용
-* [첫번째 예제]( https://github.com/Lee-HS357/24_HRD_JAVA/blob/main/Hello.java)
 3. 자바 변수 자료형 
 * 정수형 데이터 타입
 > int : 4바이트 크기
@@ -21,16 +20,14 @@
 > char :  2바이트 크기
 * 문자열 데이터 타입(기본 타입)
 > String : 자바에서는 문자열을 다룰 때 String 클래스를 주로 사용 객체로 취급
-* [두번째 예제](https://github.com/Lee-HS357/24_HRD_JAVA/blob/main/VarTest1.java)
 * 캐스팅 연산자 : 큰 타입을 작은 타입으로 변환할 때 사용
 * 작은 허용 범위 타입 = 큰 허용 범위 타입
-* [세번째 예제](https://github.com/Lee-HS357/24_HRD_JAVA/blob/main/VarTest2.java)
 * Integer.parseInt : 문자열을 정수로 변환하는 자바 메서드
 4. 자바 입출력 
 * 참조형 변수: 클래스나 인터페이스를 기반으로 한 변수
 * 형식: 클래스이름 변수명 = new 클래스이름()
 > 예) Scanner scan = new Scanner(System.in)
-* [네번째 예제](https://github.com/Lee-HS357/24_HRD_JAVA/blob/main/VarTest4.java)
+[예제](https://github.com/Lee-HS357/24_HRD_JAVA/tree/main/day01)
 ## 자바02
 1. 연산자 
 > * 산술 연산자 *(곱셈) /(나눗셈) %(나머지) +(덧셈) -(뺄셈)
