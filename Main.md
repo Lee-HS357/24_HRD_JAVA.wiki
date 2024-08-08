@@ -60,7 +60,7 @@
 * 속성은 객체 모델링을 통해 필드(변수)로 변경
 메소드명(매개변수,...){실행할 콛르 작성}
 * 동작은 객체 모델일을 통해 메소드(함수)로 변경
-
+* [예제](https://github.com/Lee-HS357/24_HRD_JAVA/tree/main/day03)
 ## 기타 
 * 프로그램어스 https://programmers.co.kr/
 * 코드업 https://codeup.kr/
