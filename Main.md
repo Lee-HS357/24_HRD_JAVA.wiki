@@ -69,7 +69,7 @@
 1. 상속 
 * 중복 코드 최속화
 * 자식 클래스는 하나의 상위클래스만 상속이 가능 
-[예제](https://github.com/Lee-HS357/24_HRD_JAVA/tree/main/day04)
+* [예제](https://github.com/Lee-HS357/24_HRD_JAVA/tree/main/day04)
 ## 기타 
 * 프로그램어스 https://programmers.co.kr/
 * 코드업 https://codeup.kr/
