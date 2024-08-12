@@ -9,4 +9,4 @@
 2. 인터페이스 : 추상메소드와 상수로 구성
 * 선언: interface 인터페이스 이름
 * implements(성질이 다를 때 사용)
-
+* [예제](https://github.com/Lee-HS357/24_HRD_JAVA/tree/main/day05)
