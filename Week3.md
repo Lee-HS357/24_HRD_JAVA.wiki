@@ -5,3 +5,9 @@
 * DELETE: 데이터를 테이블에서 삭제
 * SELECT: 테이블에서 데이터를 조회
 * [예제](https://github.com/Lee-HS357/24_HRD_JAVA/tree/main/day09)
+## 안드로이드 01
+* 자바 개발 도구 설치-JDK(JAVA SE)
+* 안드로이드 SDK  설치(JAVA EE)
+* 에뮬레이터 설치
+activiy_main.xml : 앱의 레이아웃 즉 화면 구성을 담당하는 파일
+MainActivity.java : xml에 배치된 위젯들의 기능을 구현한는 파일
