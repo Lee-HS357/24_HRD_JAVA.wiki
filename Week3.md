@@ -13,3 +13,6 @@
 * MainActivity.java : xml에 배치된 위젯들의 기능을 구현한는 파일
 * < /> : 태그 
 * xmlns(xml namespace) - xemlns : <name>=<'url'>
+## 안드로이드 02
+* button : 이벤트 발생 > 메세지 전송 또는 화면 전환 즉 동작 구현 > 리스너(인터페이스 제공)
+* onClickListener를 통해 이벤트 처리
