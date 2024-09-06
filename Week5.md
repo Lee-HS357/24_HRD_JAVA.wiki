@@ -12,10 +12,16 @@
 > * float : 실수형 *double은 사용하지 않음
 > * int : 정수형
 > * 문자열(String)
-## 02 파이썬 
-1.조건문 
+## 02 조건문과 반복문
+1. 조건문 
 * if문
 * if elif문
- 반복문 
+2. 반복문 
 * while문
 * for문
+## 03 리스트
+1. 리스트 = [데이터, 데이터, ...]
+get = write
+set = read 
+2. 함수
+ex) print(), input(), range(), list(), append(), remove()
