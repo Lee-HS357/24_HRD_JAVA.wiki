@@ -12,3 +12,7 @@
 > * float : 실수형 *double은 사용하지 않음
 > * int : 정수형
 > * 문자열(String)
+## 02 파이썬 
+1. 반복문 
+* while문
+* for문
